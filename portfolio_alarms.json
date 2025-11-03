@@ -1,0 +1,15 @@
+{
+  "1087807405": {
+    "chat_id": "1087807405",
+    "stocks": {
+      "STRK.JK": {
+        "avd_price": 187.28,
+        "last_notified_level": -10
+      },
+      "AAPL": {
+        "avd_price": 260.0,
+        "last_notified_level": 0
+      }
+    }
+  }
+}
